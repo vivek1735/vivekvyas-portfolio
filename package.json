@@ -1,0 +1,21 @@
+{
+  "name": "vivekvyas-portfolio",
+  "version": "2.1.0",
+  "private": true,
+  "description": "Vivek Vyas — Full Stack Developer Portfolio (Zero-build vanilla architecture + Cloudflare Workers Static Assets & SQLite Durable Objects)",
+  "main": "worker/index.mjs",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node server/index.js",
+    "cf:dev": "npx wrangler dev",
+    "cf:deploy": "npx wrangler deploy",
+    "cf:types": "npx wrangler types",
+    "verify": "node scripts/verify.js",
+    "test": "node scripts/verify.js"
+  },
+  "author": "Vivek Vyas <vyasvivek361@gmail.com>",
+  "homepage": "https://github.com/vivek1735"
+}

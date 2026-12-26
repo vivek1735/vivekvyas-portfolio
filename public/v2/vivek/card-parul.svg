@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+  <defs><linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#3B8FE8"/><stop offset="100%" stop-color="#FFE2AD"/></linearGradient></defs>
+  <rect width="240" height="240" fill="url(#s)"/>
+  <circle cx="186" cy="52" r="24" fill="#FFD23F"/>
+  <path d="M0 190 Q60 175 120 185 T240 180 V240 H0Z" fill="#5CA34E"/>
+  <!-- university building -->
+  <rect x="44" y="124" width="152" height="72" rx="4" fill="#D46648"/>
+  <rect x="38" y="116" width="164" height="10" rx="3" fill="#A6432B"/>
+  <rect x="98" y="64" width="44" height="132" rx="3" fill="#E37C5D"/>
+  <path d="M90 66L120 34L150 66Z" fill="#8C3622"/>
+  <circle cx="120" cy="88" r="12" fill="#FFF8EC" stroke="#8C3622" stroke-width="2.5"/>
+  <path d="M120 81v7h5" stroke="#13233A" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+  <g fill="#FCEBD6">
+    <rect x="56" y="138" width="14" height="22" rx="7"/><rect x="76" y="138" width="14" height="22" rx="7"/>
+    <rect x="150" y="138" width="14" height="22" rx="7"/><rect x="170" y="138" width="14" height="22" rx="7"/>
+  </g>
+  <path d="M108 196v-24a12 12 0 0 1 24 0v24z" fill="#5D2216"/>
+  <rect x="18" y="16" width="88" height="28" rx="14" fill="#13233A"/>
+  <text x="62" y="34" text-anchor="middle" font-family="Bricolage Grotesque, system-ui, sans-serif" font-weight="800" font-size="13" fill="#FFD23F">CGPA 8.59</text>
+</svg>

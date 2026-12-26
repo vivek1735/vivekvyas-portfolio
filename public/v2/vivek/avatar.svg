@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2F7FD8"/>
+      <stop offset="55%" stop-color="#6BB5F5"/>
+      <stop offset="100%" stop-color="#FFD23F"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="76%" cy="22%" r="36%">
+      <stop offset="0%" stop-color="#FFF3B0" stop-opacity=".95"/>
+      <stop offset="100%" stop-color="#FFD23F" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="hoodie" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1E3352"/>
+      <stop offset="100%" stop-color="#0F1C30"/>
+    </linearGradient>
+  </defs>
+  <rect width="240" height="240" fill="url(#bg)"/>
+  <rect width="240" height="240" fill="url(#sun)"/>
+  <!-- subtle floating code brackets in sky -->
+  <g fill="none" stroke="#fff" stroke-opacity=".28" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M36 56l-12 12 12 12M60 56l12 12-12 12M52 52l-8 32"/>
+    <circle cx="198" cy="52" r="14" fill="#FFD23F" stroke="none" opacity=".9"/>
+    <path d="M180 96h24M188 106h16" stroke-opacity=".35"/>
+  </g>
+  <!-- clouds -->
+  <path d="M-10 170 Q30 148 70 165 T150 162 T250 168 V240 H-10Z" fill="#FFF8EC" opacity=".28"/>
+  <!-- shoulders / hoodie -->
+  <path d="M40 240 C48 184 78 164 120 164 C162 164 192 184 200 240 Z" fill="url(#hoodie)"/>
+  <path d="M88 168 Q120 194 152 168" fill="none" stroke="#FF6B4A" stroke-width="5" stroke-linecap="round"/>
+  <!-- hoodie strings -->
+  <path d="M106 184 v24 M134 184 v24" stroke="#FFF8EC" stroke-width="3.2" stroke-linecap="round" opacity=".85"/>
+  <!-- subtle </> emblem on hoodie -->
+  <text x="120" y="220" text-anchor="middle" font-family="ui-monospace, monospace" font-weight="700" font-size="16" fill="#9FD3FF" opacity=".85">&lt;VV/&gt;</text>
+  <!-- neck -->
+  <rect x="103" y="138" width="34" height="32" rx="14" fill="#D59A6F"/>
+  <path d="M103 150 Q120 162 137 150" fill="#B87A50" opacity=".45"/>
+  <!-- ears -->
+  <ellipse cx="77" cy="112" rx="9" ry="13" fill="#DCA277"/>
+  <ellipse cx="163" cy="112" rx="9" ry="13" fill="#DCA277"/>
+  <!-- head -->
+  <rect x="80" y="64" width="80" height="90" rx="38" fill="#E6AE82"/>
+  <!-- hair -->
+  <path d="M76 104 C74 68 92 48 124 48 C154 48 168 68 164 104 C159 86 150 76 135 74 C118 72 94 78 76 104 Z" fill="#171E2B"/>
+  <path d="M96 54 C114 44 142 46 156 62 C140 56 116 56 96 64 Z" fill="#2A364B" opacity=".55"/>
+  <!-- eyebrows -->
+  <path d="M92 98 Q102 93 111 97" fill="none" stroke="#171E2B" stroke-width="3.6" stroke-linecap="round"/>
+  <path d="M129 97 Q138 93 148 98" fill="none" stroke="#171E2B" stroke-width="3.6" stroke-linecap="round"/>
+  <!-- glasses -->
+  <g fill="rgba(255,255,255,.16)" stroke="#13233A" stroke-width="3.4">
+    <rect x="88" y="102" width="26" height="20" rx="7"/>
+    <rect x="126" y="102" width="26" height="20" rx="7"/>
+    <path d="M114 111 h12 M80 110 h8 M152 110 h8" fill="none"/>
+  </g>
+  <!-- eyes -->
+  <circle cx="101" cy="112" r="3.4" fill="#13233A"/>
+  <circle cx="139" cy="112" r="3.4" fill="#13233A"/>
+  <circle cx="102.2" cy="110.8" r="1.1" fill="#fff"/>
+  <circle cx="140.2" cy="110.8" r="1.1" fill="#fff"/>
+  <!-- warm cheeks -->
+  <ellipse cx="92" cy="126" rx="7" ry="4" fill="#FF6B4A" opacity=".22"/>
+  <ellipse cx="148" cy="126" rx="7" ry="4" fill="#FF6B4A" opacity=".22"/>
+  <!-- nose -->
+  <path d="M120 112 v11 q-3 3 -6 1" fill="none" stroke="#B87A50" stroke-width="2.4" stroke-linecap="round"/>
+  <!-- smile -->
+  <path d="M107 132 Q120 144 133 132" fill="none" stroke="#13233A" stroke-width="3.4" stroke-linecap="round"/>
+  <path d="M111 134 Q120 141 129 134" fill="#fff" opacity=".85"/>
+</svg>

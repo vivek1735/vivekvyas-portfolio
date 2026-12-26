@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vivek Vyas — Resume | Full Stack Developer</title>
+  <link rel="icon" href="/v2/icon/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=EB+Garamond:ital,wght@0,400;0,600;0,700;1,400&display=swap">
+  <style>
+    :root { --ink: #111827; --muted: #4b5563; --line: #111827; --bg: #FFF8EC; --accent: #2F7FD8; }
+    * { box-sizing: border-box; }
+    body { margin: 0; padding: 84px 16px 48px; background: var(--bg); color: var(--ink); font-family: "EB Garamond", Georgia, serif; font-size: 15.5px; line-height: 1.42; }
+    .toolbar { position: fixed; top: 16px; left: 50%; transform: translateX(-50%); z-index: 20; display: flex; gap: 10px; padding: 8px 12px; border-radius: 999px; background: rgba(255, 253, 247, .92); backdrop-filter: blur(12px); box-shadow: 0 14px 32px -16px rgba(19, 35, 58, .45), 0 0 0 1px rgba(19, 35, 58, .08); font-family: "Bricolage Grotesque", system-ui, sans-serif; }
+    .toolbar a, .toolbar button { display: inline-flex; align-items: center; gap: 7px; padding: 9px 16px; border-radius: 999px; border: 0; font: 700 13.5px/1 "Bricolage Grotesque", system-ui, sans-serif; text-decoration: none; cursor: pointer; }
+    .tb-back { background: rgba(19, 35, 58, .08); color: #13233A; }
+    .tb-print { background: #13233A; color: #FFF8EC; }
+    .tb-back:hover { background: rgba(19, 35, 58, .14); }
+    .tb-print:hover { background: #22395a; }
+    .sheet { max-width: 820px; margin: 0 auto; background: #fff; padding: 40px 48px; border-radius: 10px; box-shadow: 0 24px 60px -28px rgba(19, 35, 58, .28), 0 0 0 1px rgba(19, 35, 58, .06); }
+    header { text-align: center; margin-bottom: 14px; }
+    h1 { margin: 0; font-size: 32px; letter-spacing: .06em; font-weight: 700; text-transform: uppercase; }
+    .subtitle { margin: 2px 0 6px; font-size: 16px; color: var(--muted); }
+    .contact { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 14px; font-size: 14px; }
+    .contact a { color: var(--ink); text-decoration: none; border-bottom: 1px dotted rgba(17, 24, 39, .35); }
+    .contact a:hover { color: var(--accent); border-color: var(--accent); }
+    section { margin-top: 14px; }
+    h2 { margin: 0 0 6px; padding-bottom: 2px; border-bottom: 1.4px solid var(--line); font-size: 14px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+    p { margin: 4px 0; }
+    .row { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+    .row b { font-size: 16px; }
+    .row .meta { font-style: italic; color: var(--muted); }
+    .row .right { text-align: right; font-weight: 600; font-size: 14.5px; }
+    .subrow { display: flex; justify-content: space-between; font-style: italic; color: var(--muted); font-size: 14.5px; }
+    .links { font-weight: 400; font-size: 14px; margin-left: 6px; }
+    .links a { color: var(--ink); text-decoration: none; border-bottom: 1px solid rgba(17, 24, 39, .3); margin-left: 4px; }
+    .links a:hover { color: var(--accent); }
+    ul { margin: 4px 0 8px; padding-left: 18px; }
+    li { margin: 2px 0; }
+    .tech { margin: 4px 0 10px; font-style: italic; }
+    .tech b { font-style: normal; }
+    .skills { display: grid; grid-template-columns: 185px 1fr; gap: 3px 12px; }
+    .skills dt { font-weight: 700; }
+    .skills dd { margin: 0; }
+    @media (max-width: 640px) {
+      .sheet { padding: 24px 20px; }
+      .skills { grid-template-columns: 1fr; gap: 2px; }
+      .skills dd { margin-bottom: 6px; }
+    }
+    @media print {
+      body { padding: 0; background: #fff; font-size: 13.5px; }
+      .toolbar { display: none; }
+      .sheet { box-shadow: none; padding: 0; border-radius: 0; max-width: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <a class="tb-back" href="/">← Back to Portfolio</a>
+    <button class="tb-print" type="button" onclick="window.print()">Print / Save PDF ↗</button>
+  </div>
+  <main class="sheet">
+    <header>
+      <h1>Vivek Vyas</h1>
+      <p class="subtitle">Full Stack Developer</p>
+      <div class="contact">
+        <a href="tel:+916266774820">+91 62667 74820</a>
+        <a href="mailto:vyasvivek361@gmail.com">vyasvivek361@gmail.com</a>
+        <a href="https://www.linkedin.com/in/vivek-vyas-8777752b0" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/vivek1735" target="_blank" rel="noopener">GitHub</a>
+        <span>Vadodara</span>
+      </div>
+    </header>
+
+    <section>
+      <h2>Professional Summary</h2>
+      <p>B.Tech CSE student (2027, CGPA 8.59) skilled in React, Node.js, Express and MongoDB, with project experience in JWT authentication, REST APIs and automated testing. Seeking an entry-level Full Stack Developer role.</p>
+    </section>
+
+    <section>
+      <h2>Work Experiences</h2>
+      <div class="row"><b>Core Member</b><span class="right">2024 – 2025</span></div>
+      <div class="subrow"><span>IEEE Parul University</span></div>
+      <ul>
+        <li>Coordinated core team activities, event planning and execution.</li>
+        <li>Supported the team that managed a MATLAB learning workshop.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <div class="row"><b>Parul University</b><span class="right">2023 – 2027</span></div>
+      <div class="subrow"><span>B.Tech CSE</span><span>CGPA : 8.59</span></div>
+    </section>
+
+    <section>
+      <h2>Projects</h2>
+      <div class="row">
+        <div><b>DevConnect</b> <span class="links">| <a href="https://devconnect-five-phi.vercel.app" target="_blank" rel="noopener">Vercel ↗</a> · <a href="https://github.com/vivek1735/devconnect" target="_blank" rel="noopener">GitHub ↗</a></span></div>
+      </div>
+      <div class="subrow"><span>Full-Stack Developer</span></div>
+      <ul>
+        <li>Architected a full-stack developer social network featuring cursor-based pagination on compound <code>(createdAt, _id)</code> MongoDB indexes, <strong>eliminating page drift</strong> and maintaining <strong>O(1) query latency</strong> during infinite scrolling.</li>
+        <li>Implemented dual-token authentication utilizing in-memory access JWTs and rotated, hashed refresh tokens with automatic token family reuse detection and multi-tab synchronization via <code>BroadcastChannel</code>.</li>
+        <li>Engineered direct signed media uploads to Cloudinary with client-side WebP compression (<strong>&lt;1MB</strong>) and backend cryptographic HMAC-SHA1 signature verification, bypassing Node.js server disk/memory overhead.</li>
+        <li>Built an ETag-based conditional caching layer for the GitHub REST API with graceful degradation, <strong>reducing upstream API quota consumption by up to 95%</strong>.</li>
+        <li>Hardened production security using Helmet, IP/user rate-limiting, SameSite cookies, reverse-proxy configuration, and <strong>100% Zod input validation covered by 26 automated integration tests</strong>.</li>
+      </ul>
+      <p class="tech"><b>Technologies / Tools Used:</b> React, Node.js, Express, MongoDB, Tailwind CSS</p>
+
+      <div class="row">
+        <div><b>SkillFirst</b> <span class="links">| <a href="https://github.com/vivek1735/skillfirst-new" target="_blank" rel="noopener">GitHub ↗</a></span></div>
+      </div>
+      <ul>
+        <li>Engineered a MERN (MongoDB, Express.js, React.js, Node.js) application with secure authentication and role-based access control.</li>
+        <li>Created 3 role-specific dashboards for students, admins and recruiters.</li>
+        <li>Delivered student access to tests, scores and hiring opportunities, plus recruiter tools for performance evaluation and hiring updates.</li>
+        <li>Designed admin tools for activity monitoring and platform data management.</li>
+      </ul>
+      <p class="tech"><b>Technologies / Tools Used:</b> MongoDB, Express.js, React, Node.js</p>
+    </section>
+
+    <section>
+      <h2>Skills</h2>
+      <dl class="skills">
+        <dt>Databases:</dt><dd>MongoDB, Mongoose, MySQL</dd>
+        <dt>Frameworks &amp; Libraries:</dt><dd>React, Tailwind CSS, TanStack Query, Node.js, Express</dd>
+        <dt>Programming Languages:</dt><dd>C, C++, Python, JavaScript, HTML, CSS</dd>
+        <dt>Tools &amp; Platforms:</dt><dd>Vitest, Supertest, Git, GitHub, VSCode</dd>
+      </dl>
+    </section>
+
+    <section>
+      <h2>Certifications &nbsp;<a href="https://drive.google.com/drive/folders/1KPY4rw58iuarGn0lOLMOHPSSSiNMTLbW" target="_blank" rel="noopener" style="font-size:11px;font-weight:600;text-transform:none;letter-spacing:0;color:#2F7FD8;text-decoration:none">Verify all on Drive ↗</a></h2>
+      <ul>
+        <li><strong>Microsoft Certified:</strong> <a href="https://drive.google.com/file/d/17CRy4wa2byZNE9x3wTH4D_yLMhc9AoLZ/view" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline;text-underline-offset:2px">Azure Administrator Associate (AZ-104)</a> <span style="color:#5B6B7C;font-size:12px">— ID: AD5EAD13187F99AD · Dec 2025</span></li>
+        <li><strong>Microsoft Certified:</strong> <a href="https://drive.google.com/file/d/18SjF1xAJi-z4RSjCGe0JsdtfaoAQXd2L/view" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline;text-underline-offset:2px">Azure AI Cloud Developer Associate (AI-200)</a> <span style="color:#5B6B7C;font-size:12px">— ID: 22F369CECFFD847C · Sep 2026</span></li>
+        <li><strong>Microsoft Fundamentals:</strong> <a href="https://drive.google.com/file/d/19Li-p18xIKop9qzaZTk1D3Fvp6lWNQko/view" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline;text-underline-offset:2px">AI-900</a>, <a href="https://drive.google.com/file/d/1eAqxpeLyNEVYuGFqJS5aRIMSEaHEusQ5/view" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline;text-underline-offset:2px">DP-900</a>, <a href="https://drive.google.com/file/d/1xX5L00sLqdJ-tz-al3mqN5pJ8956CPDk/view" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline;text-underline-offset:2px">PL-900</a>, <a href="https://drive.google.com/file/d/177HvYSqCTvaRIaOVN1ro_5piaBijHNMw/view" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline;text-underline-offset:2px">SC-900</a> <span style="color:#5B6B7C;font-size:12px">(Certiport Verified)</span></li>
+        <li><strong>NPTEL:</strong> Computer Networks and Internet Protocols</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Hackathons</h2>
+      <div class="row"><b>Code Fusion Hackathon</b><span class="right">Aug 2026</span></div>
+      <div class="subrow"><span>CodeVerse</span><span>Faridabad, Haryana</span></div>
+      <ul>
+        <li>Designed the system architecture for J.A.R.V.I.S, a multi-agent AI assistant, in a team of 4.</li>
+        <li>Built the crew-based assistant with Python, FastAPI, Socket.IO, LangChain and LLaMA 3.3 70B (Groq API).</li>
+        <li>Integrated a React/Three.js 3D interface, voice interaction and OpenCV face recognition, secured by Fernet encryption and rate limiting.</li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>

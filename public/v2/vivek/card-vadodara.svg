@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2D4A8C"/>
+      <stop offset="48%" stop-color="#E87A5D"/>
+      <stop offset="100%" stop-color="#FFD26B"/>
+    </linearGradient>
+  </defs>
+  <rect width="240" height="240" fill="url(#sky)"/>
+  <circle cx="120" cy="138" r="40" fill="#FFF3C4" opacity=".92"/>
+  <!-- Laxmi Vilas inspired heritage silhouette -->
+  <path d="M0 176 H240 V240 H0Z" fill="#1C2942"/>
+  <g fill="#253554">
+    <rect x="30" y="142" width="180" height="36"/>
+    <path d="M88 142 Q120 88 152 142 Z"/>
+    <path d="M46 142 Q64 114 82 142 Z"/>
+    <path d="M158 142 Q176 114 194 142 Z"/>
+    <rect x="117" y="96" width="6" height="18"/>
+    <circle cx="120" cy="94" r="4"/>
+  </g>
+  <g fill="#FFD23F" opacity=".8">
+    <rect x="58" y="152" width="10" height="14" rx="5"/><rect x="82" y="152" width="10" height="14" rx="5"/>
+    <rect x="115" y="148" width="10" height="18" rx="5"/><rect x="148" y="152" width="10" height="14" rx="5"/>
+    <rect x="172" y="152" width="10" height="14" rx="5"/>
+  </g>
+  <text x="120" y="212" text-anchor="middle" font-family="Bricolage Grotesque, system-ui, sans-serif" font-weight="800" font-size="16" letter-spacing="1.5" fill="#FFF8EC">VADODARA</text>
+  <text x="120" y="228" text-anchor="middle" font-family="Bricolage Grotesque, system-ui, sans-serif" font-size="10.5" fill="#9FD3FF">Gujarat · India</text>
+</svg>

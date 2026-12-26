@@ -1,0 +1,45 @@
+{
+  // Vivek Vyas Portfolio — Cloudflare Workers + Static Assets + SQLite Durable Object
+  "name": "vivekvyas-portfolio",
+  "main": "worker/index.mjs",
+  "compatibility_date": "2026-12-25",
+  "compatibility_flags": ["nodejs_compat"],
+  "workers_dev": true,
+
+  // Global edge static asset serving (zero Worker invocations for HTML/CSS/JS/media)
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "not_found_handling": "single-page-application",
+    "run_worker_first": ["/api/*"]
+  },
+
+  // Zero-setup global persistence on Cloudflare Workers Free Plan (SQLite-backed Durable Objects)
+  "durable_objects": {
+    "bindings": [
+      {
+        "name": "PORTFOLIO_STATE",
+        "class_name": "PortfolioState"
+      }
+    ]
+  },
+  "migrations": [
+    {
+      "tag": "v1",
+      "new_sqlite_classes": ["PortfolioState"]
+    }
+  ],
+
+  // Production observability: structured logs + distributed tracing
+  "observability": {
+    "enabled": true,
+    "logs": {
+      "enabled": true,
+      "head_sampling_rate": 1
+    },
+    "traces": {
+      "enabled": true,
+      "head_sampling_rate": 0.05
+    }
+  }
+}

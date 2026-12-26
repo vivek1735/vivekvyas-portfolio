@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+  <rect width="240" height="240" fill="#131A24"/>
+  <rect x="16" y="18" width="208" height="204" rx="14" fill="#0B1017" stroke="#263245" stroke-width="2"/>
+  <circle cx="34" cy="34" r="5" fill="#FF6159"/><circle cx="50" cy="34" r="5" fill="#FFBD2E"/><circle cx="66" cy="34" r="5" fill="#28C941"/>
+  <text x="128" y="38" font-family="ui-monospace, monospace" font-size="10" fill="#7B8BA3">vitest run</text>
+  <g font-family="ui-monospace, monospace" font-size="11">
+    <text x="28" y="70" fill="#4ADE80">✓ auth.rotation.test.js</text>
+    <text x="28" y="92" fill="#4ADE80">✓ feed.cursor.o1.test.js</text>
+    <text x="28" y="114" fill="#4ADE80">✓ github.etag.cache.js</text>
+    <text x="28" y="136" fill="#4ADE80">✓ upload.hmac.test.js</text>
+    <text x="28" y="158" fill="#4ADE80">✓ zod.security.test.js</text>
+  </g>
+  <rect x="28" y="176" width="184" height="32" rx="8" fill="#123624" stroke="#22C55E"/>
+  <text x="120" y="197" text-anchor="middle" font-family="Bricolage Grotesque, system-ui, sans-serif" font-weight="800" font-size="14" fill="#4ADE80">26 / 26 PASSED</text>
+</svg>

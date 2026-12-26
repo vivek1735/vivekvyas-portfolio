@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 280" fill="none">
+  <defs>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0E223D"/>
+      <stop offset="48%" stop-color="#173866"/>
+      <stop offset="100%" stop-color="#0A172B"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#9FD3FF"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity=".4"/>
+      <stop offset="100%" stop-color="#FFD23F"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="85%" cy="18%" r="55%">
+      <stop offset="0%" stop-color="#00A4EF" stop-opacity=".35"/>
+      <stop offset="100%" stop-color="#00A4EF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="2" y="2" width="456" height="276" rx="26" fill="url(#metal)" stroke="url(#rim)" stroke-width="2.5"/>
+  <rect x="2" y="2" width="456" height="276" rx="26" fill="url(#glow)"/>
+  <g transform="translate(32 28)">
+    <rect x="0" y="0" width="14" height="14" rx="2" fill="#F25022"/>
+    <rect x="16" y="0" width="14" height="14" rx="2" fill="#7FBA00"/>
+    <rect x="0" y="16" width="14" height="14" rx="2" fill="#00A4EF"/>
+    <rect x="16" y="16" width="14" height="14" rx="2" fill="#FFB900"/>
+    <text x="42" y="14" font-family="Bricolage Grotesque, system-ui, sans-serif" font-weight="700" font-size="11" letter-spacing="2" fill="#9FD3FF">MICROSOFT CERTIFIED</text>
+    <text x="42" y="30" font-family="Bricolage Grotesque, system-ui, sans-serif" font-weight="800" font-size="15" fill="#FFFFFF">Vivek Vyas</text>
+  </g>
+  <rect x="336" y="28" width="92" height="28" rx="14" fill="#FFD23F"/>
+  <text x="382" y="46" text-anchor="middle" font-family="Bricolage Grotesque, system-ui, sans-serif" font-weight="800" font-size="12" fill="#13233A">6× CREDENTIALS</text>
+  <text x="32" y="106" font-family="Bricolage Grotesque, system-ui, sans-serif" font-weight="800" font-size="28" letter-spacing="-.8" fill="#FFFFFF">Azure Cloud &amp; AI</text>
+  <text x="32" y="130" font-family="Bricolage Grotesque, system-ui, sans-serif" font-weight="500" font-size="14" fill="#BBD8F5">Associate + Fundamentals Certified Engineer</text>
+  <!-- Associate pills -->
+  <g transform="translate(32 146)">
+    <rect width="192" height="54" rx="12" fill="rgba(255,255,255,.1)" stroke="rgba(159,211,255,.35)"/>
+    <text x="14" y="19" font-family="Bricolage Grotesque, system-ui, sans-serif" font-weight="800" font-size="13" fill="#FFD23F">AZ-104</text>
+    <text x="14" y="34" font-family="Bricolage Grotesque, system-ui, sans-serif" font-weight="500" font-size="10.5" fill="#E6F1FC">Azure Administrator Assoc.</text>
+    <text x="14" y="47" font-family="ui-monospace, monospace" font-weight="600" font-size="8.5" fill="#9FD3FF">ID: AD5EAD13187F99AD</text>
+    <rect x="204" width="192" height="54" rx="12" fill="rgba(255,255,255,.1)" stroke="rgba(159,211,255,.35)"/>
+    <text x="218" y="19" font-family="Bricolage Grotesque, system-ui, sans-serif" font-weight="800" font-size="13" fill="#6EE7B7">AI-200</text>
+    <text x="218" y="34" font-family="Bricolage Grotesque, system-ui, sans-serif" font-weight="500" font-size="10.5" fill="#E6F1FC">Azure AI Cloud Dev Assoc.</text>
+    <text x="218" y="47" font-family="ui-monospace, monospace" font-weight="600" font-size="8.5" fill="#9FD3FF">ID: 22F369CECFFD847C</text>
+  </g>
+  <!-- Fundamentals row -->
+  <g transform="translate(32 216)" font-family="Bricolage Grotesque, system-ui, sans-serif" font-weight="700" font-size="11.5">
+    <rect width="74" height="28" rx="9" fill="rgba(255,255,255,.08)"/><text x="37" y="18" text-anchor="middle" fill="#FFFFFF">AI-900</text>
+    <rect x="82" width="74" height="28" rx="9" fill="rgba(255,255,255,.08)"/><text x="119" y="18" text-anchor="middle" fill="#FFFFFF">DP-900</text>
+    <rect x="164" width="74" height="28" rx="9" fill="rgba(255,255,255,.08)"/><text x="201" y="18" text-anchor="middle" fill="#FFFFFF">PL-900</text>
+    <rect x="246" width="74" height="28" rx="9" fill="rgba(255,255,255,.08)"/><text x="283" y="18" text-anchor="middle" fill="#FFFFFF">SC-900</text>
+    <rect x="328" width="68" height="28" rx="9" fill="rgba(255,210,63,.2)"/><text x="362" y="18" text-anchor="middle" fill="#FFD23F">NPTEL</text>
+  </g>
+</svg>

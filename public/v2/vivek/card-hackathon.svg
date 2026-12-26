@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+  <defs>
+    <radialGradient id="orb" cx="50%" cy="46%" r="44%">
+      <stop offset="0%" stop-color="#67E8F9"/>
+      <stop offset="45%" stop-color="#7B5CD6"/>
+      <stop offset="100%" stop-color="#140C2E" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="240" height="240" fill="#120B29"/>
+  <circle cx="120" cy="108" r="96" fill="url(#orb)"/>
+  <g fill="none" stroke="#9FD3FF" stroke-opacity=".65">
+    <ellipse cx="120" cy="108" rx="64" ry="26" stroke-width="2" transform="rotate(-24 120 108)"/>
+    <ellipse cx="120" cy="108" rx="64" ry="26" stroke-width="2" transform="rotate(24 120 108)"/>
+    <circle cx="120" cy="108" r="44" stroke="#67E8F9" stroke-width="2.4" stroke-dasharray="7 5"/>
+  </g>
+  <circle cx="120" cy="108" r="22" fill="#FFFFFF" opacity=".92"/>
+  <circle cx="120" cy="108" r="14" fill="#67E8F9"/>
+  <!-- 4 agent nodes -->
+  <g fill="#FFD23F" stroke="#120B29" stroke-width="2">
+    <circle cx="62" cy="78" r="7"/><circle cx="178" cy="78" r="7"/>
+    <circle cx="62" cy="138" r="7"/><circle cx="178" cy="138" r="7"/>
+  </g>
+  <text x="120" y="196" text-anchor="middle" font-family="Bricolage Grotesque, system-ui, sans-serif" font-weight="800" font-size="16" letter-spacing="2" fill="#FFFFFF">J.A.R.V.I.S</text>
+  <text x="120" y="216" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" fill="#9FD3FF">Code Fusion · 3D Multi-Agent</text>
+</svg>
